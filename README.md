@@ -36,6 +36,7 @@ A curated list of awesome resources for Consumer-Driven Contracts Testing
 - [PACT Stub Server](https://github.com/pact-foundation/pact-stub-server) - Wraps the Pact Rust mock server in a Docker container.
 - [Spring Cloud Contract](#https://cloud.spring.io/spring-cloud-contract/) - 
 - [Specmatic](https://specmatic.io/) - Open-source tool for Contract-Driven Development turning OpenAPI, AsyncAPI, and GraphQL into executable contracts.
+- [Keploy](https://keploy.io/contract-testing) - Traffic-based contract testing that captures real API interactions between services and flags field-level schema drift and breaking changes against recorded baselines, without hand-written contracts.
 
 ## Node.js
 - [PACT Node.js](https://github.com/pact-foundation/pact-node) - Node version of Pact, a Contract Testing Framework.
